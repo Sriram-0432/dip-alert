@@ -541,3 +541,6 @@ date,nav_date,fund,nav,peak_3m,dd_3m_pct,peak_6m,dd_6m_pct,vix,regime,nifty50_dd
 2026-12-09,PPFAS Flexi Cap Direct,122639,97.0514,97.7858,2026-11-30,0.75,,WAIT,66.2,False,1.39,🌊 Systemic Dip,14.43,False,58d22c1dc0ba2f39c570c15af6934360
 2026-12-09,UTI Nifty 50 Index Direct,120716,182.7093,184.2353,2026-11-30,0.83,,WAIT,64.9,False,1.39,🌊 Systemic Dip,14.43,False,60f3a81b99dc29d52f9429be3538a318
 2026-12-09,Motilal Oswal Midcap Direct,127042,123.8048,123.8048,2026-12-08,0.0,,WAIT,65.6,False,1.39,🌊 Systemic Dip,14.43,False,80877e142aee4a5c1a72fb8e78d1a7bc
+2026-12-10,PPFAS Flexi Cap Direct,122639,97.1308,97.7858,2026-11-30,0.67,,WAIT,66.6,False,2.31,🌊 Systemic Dip,14.52,False,d73f812eb23fad3219abb928fa1655da
+2026-12-10,UTI Nifty 50 Index Direct,120716,182.9056,184.2353,2026-11-30,0.72,,WAIT,65.3,False,2.31,🌊 Systemic Dip,14.52,False,fb4a0c98537cd83d7afce6d90ea1915e
+2026-12-10,Motilal Oswal Midcap Direct,127042,124.1008,124.1008,2026-12-09,0.0,,WAIT,66.6,False,2.31,🌊 Systemic Dip,14.52,False,d4e08fda4fb1ed78a2987c7a23e75ba1
