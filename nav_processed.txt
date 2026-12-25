@@ -544,3 +544,6 @@
 2026-12-24|PPFAS Flexi Cap Direct
 2026-12-24|UTI Nifty 50 Index Direct
 2026-12-24|Motilal Oswal Midcap Direct
+2026-12-25|PPFAS Flexi Cap Direct
+2026-12-25|UTI Nifty 50 Index Direct
+2026-12-25|Motilal Oswal Midcap Direct
